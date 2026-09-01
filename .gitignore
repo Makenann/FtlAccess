@@ -1,0 +1,34 @@
+# Codex local settings
+.Codex/
+
+# Build output
+bin/
+obj/
+build/
+backups/
+archive/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+
+# Local files
+*.zip
+rimworld_access-master/
+upstream/
+game-research/
+third-party/Tolk/runtime-manifest.json
+third-party/Tolk/notices/
+third-party/FtlAccess/runtime-manifest.json
+
+# Local validation artifacts
+__pycache__/
+*.pyc
