@@ -1,206 +1,251 @@
 # FtlAccess
-Screen reader accessibility for FTL: Faster Than Light – Advanced Edition.
-FtlAccess adds NVDA speech, keyboard-friendly navigation, accessible menus,
-ship and crew review, combat feedback, targeting, stores, maps, and major
-gameplay support to the real core game. Blind players receive the real game
-state and use FTL's real controls, systems, and consequences.
-## Supported Versions
+Screen-reader accessibility for FTL: Faster Than Light – Advanced Edition.
+FtlAccess makes major parts of FTL playable with NVDA by providing spoken game information, keyboard-friendly navigation, accessible combat and targeting, ship and crew management, stores, maps, events, and other gameplay systems.
+The mod works with FTL's real game state and mechanics rather than replacing the game with a separate simplified interface.
+## Supported Version
 FtlAccess 1.0 currently supports:
-- the unmodified Windows x86 GOG release of FTL: Advanced Edition 1.6.22
-- the core game, with or without its built-in Advanced Edition content enabled
-- NVDA as the verified screen reader
-
-Hyperspace, Multiverse, other gameplay overhauls, modified executables, and
-unknown game-data files are not supported.
+* FTL: Advanced Edition 1.6.22
+* Windows x86 GOG release
+* The unmodified core game
+* Advanced Edition content enabled or disabled
+* NVDA
+Currently unsupported:
+* Hyperspace
+* Multiverse
+* Modified FTL executables
+* Other major gameplay overhauls
+* Unknown or modified game-data files
+The installer checks the game before installation and refuses to modify unsupported copies.
+## Main Features
+FtlAccess provides screen-reader access to:
+* Main menus and dialogs
+* Event text and choices
+* Ship status and active problems
+* Crew
+* Rooms and doors
+* Systems and subsystems
+* Weapons and Autofire
+* Drones
+* Enemy ship information
+* Weapon targeting
+* Teleporter, Mind Control, and Hacking targeting
+* Combat events and damage
+* Beacon and sector maps
+* Stores
+* Ship upgrades
+* Equipment
+* Crew management
+* Jump controls
+* Ship information
+* Accessibility settings
 ## Installation
 ### Requirements
-- FTL: Advanced Edition for Windows
-- NVDA
-- The FtlAccess release installer
-### Step 1: Run The Installer
+You need:
+* FTL: Advanced Edition for Windows
+* NVDA
+* The FtlAccess installer
+### Install
 1. Start the FtlAccess installer.
-2. Select the main FTL folder—the folder containing FTLGame.exe and
-   ftl.dat.
-3. Listen to the detected version and installation summary, then confirm.
-The installer verifies the game executable and data before changing anything.
-If the copy is unsupported, modified, or conflicts with an existing loader,
-installation stops without altering the game folder.
-### Step 2: Start The Game
-Start NVDA, then launch FTL normally.
-If the mod loaded correctly, the first menu announcement will begin with:
-FTL accessibility loaded.
-The current menu item follows that message, such as New Game.
-## Main Controls
-Most accessible screens use the same small set of keys:
-- Up / Down: move through the current list
-- Left / Right: change a tab, view, layout, value, or related selection
-- Enter: activate the focused control or begin its real game action
-- Space: read the complete visible description, tooltip, or current details
-- Escape: cancel the current action or return to the previous screen
-- Home / End: move to the first or last item where supported
-- Tab: open Ship Review during ordinary gameplay
-- F12: open the FtlAccess menu
-Instructions are spoken when a screen opens. FTL's configurable gameplay
-hotkeys still work normally, and relevant configured hotkeys are included at
-the end of system and control details.
-## Menus And Dialogs
-Use Up and Down to browse most menus and Enter to activate. Space
-reads the focused item's complete visible description when one exists, and
-Escape returns to the previous screen.
-Event dialogs speak the complete visible event text and choices when they
-appear. Afterward, use Up and Down to review choices, Space to repeat the
-event, and Enter to choose. Requirements, disabled choices, and visible
-rewards or costs are included when the game shows them.
-Text fields use normal typing to edit, Left and Right to review letters,
-Up or Down to repeat the complete text, Enter to accept, and Escape to
-cancel.
+2. Select the main FTL folder containing `FTLGame.exe` and `ftl.dat`.
+3. Listen to the detected game version and installation summary.
+4. Confirm the installation.
+The installer verifies the game executable and data before modifying anything.
+If the game is unsupported, modified, or conflicts with another loader, installation stops without changing the FTL folder.
+### Start FTL
+Start NVDA first, then launch FTL normally.
+If FtlAccess loads successfully, the first menu announcement will begin with:
+`FTL accessibility loaded.`
+The currently focused menu item follows the startup message.
+## Basic Controls
+Most accessible screens use the same controls:
+| Key            | Action                                            |
+| -------------- | ------------------------------------------------- |
+| `Up / Down`    | Move through items                                |
+| `Left / Right` | Change tabs, views, values, or related selections |
+| `Enter`        | Activate or perform the selected action           |
+| `Space`        | Read complete details or the visible tooltip      |
+| `Escape`       | Cancel or return                                  |
+| `Home / End`   | First or last item where supported                |
+| `Tab`          | Open Ship Review during gameplay                  |
+| `F12`          | Open the FtlAccess accessibility menu             |
+Instructions are spoken when many screens open.
+FTL's normal configurable gameplay hotkeys continue to work.
 ## Ship Review
-Press Tab during gameplay to open Ship Review. FTL pauses while it is open,
-so the battle does not advance during review.
-Ship Review includes Ship Status and Active Problems, every installed system
-and subsystem, Jump, Crew, Rooms and Doors, Weapons and Autofire, Drones, the
-Enemy Ship, and Ship Info.
-- Up / Down: browse
-- Enter: open the focused section or activate Jump
-- Left / Right: adjust the focused system's power
-- Space: read complete details and the real visible tooltip
-- Escape: close Ship Review and return to the game
-## Crew, Rooms, And Doors
+Press `Tab` during normal gameplay to open Ship Review.
+FTL pauses while Ship Review is open.
+From here you can access:
+* Ship Status
+* Active Problems
+* Systems and subsystems
+* Jump
+* Crew
+* Rooms and doors
+* Weapons and Autofire
+* Drones
+* Enemy Ship
+* Ship Info
+Use `Up / Down` to browse and `Enter` to open a section.
+`Space` reads complete information about the focused item.
+## Crew, Rooms, and Doors
 ### Crew
-- Up / Down: browse crew members
-- Enter: select only the focused crew member
-- Right Arrow: add the focused member to the selection
-- Left Arrow: remove the focused member from the selection
-- Space: read complete details, including health and all six skills
-- Escape: return to Ship Review
+The Crew section lets you:
+* Browse every crew member
+* Select one or multiple crew members
+* Read health and skill information
+* Prepare crew for movement
 ### Rooms
-- Up / Down: browse every real room on your ship
-- Enter: send selected crew to the focused room
-- Right Arrow: review doors connected to the focused room
-- Space: read system health, oxygen, fires, breaches, and occupants
-- Escape: return to Ship Review
-Movement results identify which crew moved, which did not, and the reason when
-FTL exposes one.
+The Rooms section exposes the real rooms on your ship.
+You can:
+* Browse rooms
+* Send selected crew to a room
+* Check oxygen
+* Check fires and breaches
+* Review occupants
+* Open connected doors
+Movement feedback identifies which crew members moved and, when FTL provides the information, why another crew member could not move.
 ### Doors
-- Up / Down: browse connected doors and outer airlocks
-- Enter: open or close the focused door
-- Space: repeat its current state
-- Escape: return to Rooms
-## Weapons And Drones
-### Weapons
-- Up / Down: browse real weapon slots and Autofire
-- Right Arrow: power the focused weapon
-- Left Arrow: depower it
-- Enter: begin targeting
-- Space: read the complete game tooltip
-- Escape: return to Ship Review
-On Autofire, Enter toggles it, Right Arrow turns it on, and Left Arrow
-turns it off. Crew in Weapons improve the system but do not choose targets or
-fire weapons by themselves.
-### Drones
-- Up / Down: browse real drone slots
-- Right Arrow: power or deploy the focused drone
-- Left Arrow: depower it
-- Enter: toggle its powered state
-- Space: read the complete game tooltip
-- Escape: return to Ship Review
+Connected doors and external airlocks can be browsed and opened or closed directly.
+## Weapons and Drones
+The Weapons section exposes your real weapon slots and Autofire state.
+You can:
+* Browse weapons
+* Power or depower weapons
+* Begin targeting
+* Toggle Autofire
+* Read the game's complete weapon tooltip
+The Drones section provides similar access to installed drone slots, including powering and deploying supported drones.
 ## Targeting
-FtlAccess provides structured access to FTL's real targeting modes:
-- Standard weapons: use Up and Down to browse enemy rooms and Enter to
-  select one.
-- Bombs: choose the target ship first, then choose one of its rooms.
-- Beams: choose a starting room and tile, use Left and Right to choose a
-  point, then repeat for the ending point. Space reads the projected path.
-- Teleporter: browse enemy rooms and press Enter to set the send or return
-  target.
-- Mind Control: browse visible rooms containing hostile crew and press Enter
-  to target one.
-- Hacking: browse enemy system rooms and press Enter to launch the real
-  Hacking drone.
-In targeting modes, Space repeats the current target details and Escape
-returns one step or cancels.
-## Combat And Survival
-Combat speech includes weapon launches; hits, misses, and interception; hull
-and system damage; shield loss and recharge; fires, breaches, oxygen danger,
-and vacuum paths; crew danger, recovery, healing, and death; hostile boarding;
-drone state; and visible resource changes.
-Messages are queued as individual screen-reader requests so a busy fight does
-not collapse unrelated events into one speech-log entry.
-Press Enter on Ship Status to open Active Problems. Use Up and Down
-to review current fires, breaches, vacuum paths, disabled systems, and
-endangered crew. Space or Enter repeats the focused problem, and Escape
-returns to Ship Review.
+FtlAccess provides structured access to FTL's different targeting systems.
+Supported targeting includes:
+* Standard weapons
+* Bombs
+* Beam weapons
+* Teleporter
+* Mind Control
+* Hacking
+Standard weapons can target enemy rooms directly.
+Beam targeting allows you to choose the beginning and ending points of the beam path, with spoken information about the projected path.
+Other systems expose the appropriate ships, rooms, or crew required by the original FTL mechanic.
+## Combat
+Combat feedback can announce important events such as:
+* Weapon launches
+* Hits and misses
+* Projectile interception
+* Hull damage
+* System damage
+* Shield loss and recharge
+* Fires
+* Breaches
+* Oxygen danger
+* Vacuum paths
+* Crew danger and recovery
+* Healing
+* Crew deaths
+* Hostile boarding
+* Drone state
+* Visible resource changes
+Busy combat messages are queued separately so unrelated events are less likely to collapse into a single screen-reader announcement.
+### Active Problems
+From Ship Status, open Active Problems to review current dangers such as:
+* Fires
+* Breaches
+* Vacuum paths
+* Disabled systems
+* Crew members in danger
 ## Star Map
-On the beacon map:
-- Left / Right: browse reachable destinations
-- Up / Down: browse every beacon and map control
-- Space: read connections and complete details
-- Enter: travel or activate
-- Escape: close the map when FTL allows it
-On the sector map, use Left and Right to browse reachable sectors, Up
-and Down to include the Close button, Enter to choose or activate, and
-Escape to return to the beacon map.
+FtlAccess provides keyboard access to both the beacon map and sector map.
+You can:
+* Browse reachable destinations
+* Browse other visible beacons
+* Read beacon connections and details
+* Travel to a selected destination
+* Browse reachable sectors
+* Select the next sector
+The map uses the real FTL navigation state.
 ## Store
-- Up / Down: browse everything shown
-- Left / Right: switch Buy and Sell views or change Store pages
-- Enter: buy, activate, repair, or begin a safe two-step sale
-- Space: read complete visible details and tooltips
-- Tab: read all current Store resources
-- Escape: cancel a pending sale first, or close the Store
-Selling requires a second Enter press so an item cannot be sold while the
-player is only exploring the list.
+Stores can be explored without purchasing or selling items accidentally.
+You can:
+* Browse everything currently shown
+* Switch between Buy and Sell
+* Change Store pages
+* Read complete item information
+* Buy items
+* Repair the ship
+* Sell equipment
+* Review current Store resources
+Selling uses a confirmation step so simply exploring the list cannot immediately sell an item.
 ## Ship Info
-Ship Info exposes FTL's real Upgrades, Crew, and Equipment tabs.
-- Left / Right: change tabs
-- Up / Down: browse
-- Space: read complete details
-- Escape: cancel the current selection or close the screen
-On Upgrades, Enter adds an upgrade and Backspace removes a pending upgrade.
-On Crew, Enter opens available actions. On Equipment, Enter selects an
-item and then its destination; valid moves take effect immediately.
+Ship Info exposes FTL's normal:
+* Upgrades
+* Crew
+* Equipment
+You can review and interact with these systems using keyboard navigation and spoken details.
+This includes upgrading systems, managing crew actions, and moving equipment between supported locations.
+## Events and Dialogs
+When an event appears, FtlAccess reads the visible event text and available choices.
+Use:
+* `Up / Down` to review choices
+* `Space` to repeat the event
+* `Enter` to choose
+* `Escape` where the game allows cancellation
+Visible requirements, disabled choices, rewards, and costs are included when FTL exposes them.
+Text-entry dialogs also support accessible typing and character review.
 ## FtlAccess Menu
-Press F12 while FTL is running to open the accessibility menu.
-- Up / Down: browse
-- Left / Right or Enter: change a toggle
-- Space: read details
-- Escape or F12: close the menu
+Press `F12` while FTL is running to open the accessibility menu.
+Use:
+* `Up / Down` to browse
+* `Left / Right` or `Enter` to change supported options
+* `Space` to read details
+* `Escape` or `F12` to close
 ## Troubleshooting
-### No Speech At Startup
-Start NVDA before FTL. If speech still does not start, run
-FtlAccessCompatibility.exe from the main game folder and read its standard
-Windows result.
-### Unsupported Or Modified Build
-Do not force FtlAccess to load. Use an official, unmodified game copy and an
-installer that explicitly supports its exact build.
+### No Speech
+Make sure NVDA is running before starting FTL.
+If speech still does not start, run:
+`FtlAccessCompatibility.exe`
+from the main FTL folder and read the result.
+### Unsupported or Modified Game
+Do not force FtlAccess to load on an unsupported game build.
+Use an official unmodified copy of the exact version supported by the current FtlAccess release.
 ### Existing Loader Conflict
-The installer refuses to overwrite an existing xinput1_4.dll or
-Hyperspace.dll. FtlAccess 1.0 is not a Hyperspace or Multiverse add-on.
-### Creating A Bug Log
-1. Press F12 and turn on Diagnostic speech log.
-2. Reproduce the problem.
-3. Quit FTL normally.
-4. Find FtlAccess.log in the main game folder.
-The log stores each requested announcement on its own line. It may contain
-spoken ship, crew, profile, or custom names, so review it before sharing.
-For build-identification problems, share FtlAccess-Compatibility.txt
-instead. Never share FTLGame.exe, ftl.dat, save files, or other copyrighted
-game files.
+FtlAccess 1.0 is not designed as a Hyperspace or Multiverse add-on.
+The installer will refuse to overwrite conflicting loader files.
+## Diagnostic Log
+If you need to report a problem:
+1. Press `F12`.
+2. Enable Diagnostic speech log.
+3. Reproduce the problem.
+4. Quit FTL normally.
+5. Find `FtlAccess.log` in the main game folder.
+The log records requested accessibility announcements.
+It may contain ship names, crew names, profile names, or other custom text, so review it before sharing.
+For game-version detection problems, use `FtlAccess-Compatibility.txt`.
+Please do not share `FTLGame.exe`, `ftl.dat`, save files, or other copyrighted FTL files.
 ## Uninstallation
 1. Close FTL.
-2. Open the FtlAccess folder inside the main game folder.
-3. Run Remove FtlAccess.exe.
-The remover verifies its manifest and removes only FtlAccess-owned files. It
-does not modify FTLGame.exe, ftl.dat, saves, or profiles. Accessibility
-preferences remain in %APPDATA%\FtlAccess unless removed manually.
-## Tester Feedback
-The most useful bug reports include:
-- the exact spoken line
-- the exact keys pressed
-- which screen, menu, ship, or system was active
-- what happened and what should have happened instead
-- the FtlAccess version and game-store version
-- FtlAccess.log when detailed speech timing matters
-- FtlAccess-Compatibility.txt when the game build is not recognized
-Feedback from blind players is especially valuable. Awkward speech, missing
-state, excessive detail, unclear controls, and actions that cannot be completed
-independently are all accessibility bugs worth reporting.
+2. Open the `FtlAccess` folder inside the main FTL directory.
+3. Run `Remove FtlAccess.exe`.
+The remover only removes files installed by FtlAccess.
+It does not modify the original FTL executable, game data, saves, or profiles.
+## Reporting Accessibility Problems
+Feedback from blind players is especially useful.
+Things worth reporting include:
+* Missing or unclear speech
+* Too much unnecessary speech
+* Information that cannot be reviewed
+* Controls that are difficult to understand
+* Game state that is only available visually
+* Actions that cannot be completed independently
+* Incorrect or confusing targeting information
+For a useful bug report, include:
+* What you were trying to do
+* The keys you pressed
+* What FtlAccess spoke
+* What happened
+* What you expected instead
+* Your FtlAccess version
+* Your FTL store/version
+* A diagnostic log when relevant
+## Developer
+FtlAccess is developed by Makenann, a blind developer from Türkiye focused on accessible software and nonvisual access to mainstream applications and games.
+Other projects:
+https://github.com/Makenann/
