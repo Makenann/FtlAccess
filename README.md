@@ -4,8 +4,7 @@ FtlAccess adds NVDA speech and keyboard-first access to the real Windows core
 game. It exposes FTL's real menus, choices, ship state, crew, systems, combat,
 maps, stores, targeting, consequences, and other gameplay information instead
 of replacing the game with a simplified parallel interface.
-* [Download the latest release](https://github.com/Makenann/FtlAccess/releases/latest)
-* [Read the changelog](CHANGELOG.md)
+[Download the latest release](https://github.com/Makenann/FtlAccess/releases/latest)
 ## What Is FTL?
 FTL is a space strategy roguelike by Subset Games. You command a ship and
 crew, distribute limited power, fight enemy ships, respond to emergencies,
