@@ -292,25 +292,6 @@ The remover verifies its manifest and removes only unchanged FtlAccess-owned
 files and its recorded Start Menu shortcut. It does not modify `FTLGame.exe`,
 `ftl.dat`, saves, or profiles. Accessibility preferences remain in
 `%APPDATA%\FtlAccess` unless removed manually.
-## Reporting Accessibility Problems
-Feedback from blind players is especially useful.
-Things worth reporting include:
-* Missing or unclear speech
-* Too much unnecessary speech
-* Information that cannot be reviewed
-* Controls that are difficult to understand
-* Game state that is only available visually
-* Actions that cannot be completed independently
-* Incorrect or confusing targeting information
-For a useful bug report, include:
-* What you were trying to do
-* The keys you pressed
-* What FtlAccess spoke
-* What happened
-* What you expected instead
-* Your FtlAccess version
-* Your FTL store/version
-* A diagnostic log when relevant
 ## Developer
 FtlAccess is developed by Makenann, a blind developer from Türkiye focused on accessible software and nonvisual access to mainstream applications and games.
 Other projects:
